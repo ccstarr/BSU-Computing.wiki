@@ -29,7 +29,7 @@ Please note: The login node is for submitting jobs and running small tests ONLY.
 
 When you submit your job, you will be allocated a certain number of cores and a certain amount of memory. Only you will be able to use these resources, and only for the time requested. At the end of your allocated time your job will be forcefully killed (losing any unsaved data) and the resources returned to the scheduler.
 
-The 1TB of memory is divided into 64 blocks of 16,120MB per core. If you request more than 16GB of memory per core, you will be allocated more than one core, for example, if you request 1 core and 50GB of memory, you will be allocated 3 cores. This means that if only 1 core is available, your job will wait in the queue.
+The 1TB of memory is divided into 64 blocks of 16,120MB per core. If you request more than 16GB of memory per core, you will be allocated more than one core, for example, if you request 1 core and 50GB of memory, you will be allocated 4 cores. This means that if only 1 core is available, your job will wait in the queue.
 
 ### Writing a SLURM Script
 
